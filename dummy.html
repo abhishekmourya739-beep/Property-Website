@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .infinite_scroll_container_head h1 {
+        margin-bottom: 50px;
+      }
+      .infinite_scroll_container {
+        width: 100%;
+        overflow: hidden;
+        padding: 40px;
+        background-color: #81bfd48c;
+      }
+      .infinite_scroll_card {
+        flex: 0 0 auto;
+        display: flex;
+        width: 300px;
+        height: 300px;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      .infinite_scroll_card img {
+        object-fit: cover;
+        width: 300px;
+        height: 300px;
+        transition: all 0.5s ease;
+      }
+      .infinite_scroll_track {
+        display: flex;
+        gap: 20px;
+        width: max-content;
+        animation: scroll 40s linear infinite;
+      }
+      @keyframes scroll {
+        0% {
+          transform: translateX(0%);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .infinite_scroll_container:hover .infinite_scroll_track {
+        animation-play-state: paused;
+      }
+
+      .infinite_scroll_card:hover img {
+        transform: scale(1.05);
+      }
+
+      .timeline {
+        position: relative;
+        padding-left: 60px;
+      }
+
+      .timeline-item {
+        position: relative;
+        margin-bottom: 40px;
+      }
+
+      .timeline-number {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        border: 2px solid #2c7a7b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: #2c7a7b;
+        background: #fff;
+        position: absolute;
+        left: -60px;
+        top: 0;
+      }
+
+      /* Vertical line */
+      .timeline-number::after {
+        content: "";
+        position: absolute;
+        width: 2px;
+        height: 60px; /* change height depending spacing */
+        background: #2c7a7b;
+        top: 45px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      /* Remove line from last number */
+
+      .timeline-item:last-child .timeline-number::after {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="infinite_scroll_container">
+      <div class="infinite_scroll_container_head">
+        <h1>Beautiful Places To Visit</h1>
+      </div>
+      <div class="infinite_scroll_track">
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (1).jpg" alt="" />
+        </div>
+
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (3).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (4).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (5).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (6).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (7).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (8).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (9).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (10).jpg" alt="" />
+        </div>
+
+        <!-- duplicating the img -->
+
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (1).jpg" alt="" />
+        </div>
+
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (3).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (4).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (5).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (6).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (7).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (8).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (9).jpg" alt="" />
+        </div>
+        <div class="infinite_scroll_card">
+          <img src="assets/img/rotating_card1 (10).jpg" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-number">01</div>
+        <div class="timeline-content">
+          <h3>Portfolio Assessment</h3>
+          <p>Comprehensive review of your financial goals...</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-number">02</div>
+        <div class="timeline-content">
+          <h3>Market Research & Analysis</h3>
+          <p>Deep dive into local market conditions...</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-number">03</div>
+        <div class="timeline-content">
+          <h3>Property Identification</h3>
+          <p>Identification and evaluation of investment properties...</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

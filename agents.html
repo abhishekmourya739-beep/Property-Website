@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TheProperty</title>
+
+    <link rel="stylesheet" href="assets/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body style="background-color: #ffffff">
+    <div class="navbar">
+      <div class="navtop">
+        <div class="navtop1">
+          <div class="navtop1_img">
+            <img src="assets/img/navtopimg.png" alt="" />
+          </div>
+
+          <div class="icons">
+            <i class="bi bi-display"></i>
+            <i class="bi bi-tablet"></i>
+            <i class="bi bi-phone"></i>
+          </div>
+        </div>
+        <div class="navtop2">
+          <i class="bi bi-chevron-left"></i><span>TheProperty</span>
+          <i class="bi bi-chevron-right"></i>
+        </div>
+        <div class="navtop3">
+          <i class="bi bi-box-arrow-up-right"></i>
+
+          <button>
+            <span><i class="bi bi-download"></i></span>DOWNLOAD
+          </button>
+        </div>
+      </div>
+
+      <div class="navbottom">
+        <div class="navlogo">
+          <h1>TheProperty</h1>
+        </div>
+
+        <ul class="navlinks">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="properties.html">Properties</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="agents.html">Agents</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+
+          <li class="dropdown">
+            <a class="nav-link" href="#"
+              >More Pages<i class="bi bi-chevron-down"></i
+            ></a>
+
+            <ul class="dropdown_content">
+              <li>
+                <a class="nav-link" href="property_details.html"
+                  >Property Details</a
+                >
+              </li>
+              <li>
+                <a class="nav-link" href="service_details.html"
+                  >Service Details</a
+                >
+              </li>
+              <li>
+                <a class="nav-link" href="agent_profile.html">Agent Profile</a>
+              </li>
+              <li>
+                <a class="nav-link" href="blog_details.html">Blog Details</a>
+              </li>
+              <li><a class="nav-link" href="terms.html">Terms</a></li>
+              <li><a class="nav-link" href="privacy.html">Privacy</a></li>
+              <li><a class="nav-link" href="404.html">404</a></li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a class="nav-link" href="#"
+              >Dropdown<i class="bi bi-chevron-down"></i
+            ></a>
+
+            <ul class="dropdown_content">
+              <li><a class="nav-link" href="#">Dropdown 1</a></li>
+
+              <li class="deep_dropdown">
+                <a class="nav-link" href="#"
+                  >Deep Dropdown<i class="bi bi-chevron-down"></i
+                ></a>
+                <ul class="deep_dropdown_content">
+                  <li><a class="nav-link" href="#">Deep Dropdown 1</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 2</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 3</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 4</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+
+              <li><a class="nav-link" href="#">Dropdown 2</a></li>
+              <li><a class="nav-link" href="#">Dropdown 3</a></li>
+              <li><a class="nav-link" href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><button>Get Started</button></li>
+          <li>
+            <i
+              id="hamburger"
+              class="mobile-nav-toggle d-xl-none bi bi-list"
+            ></i>
+          </li>
+        </ul>
+      </div>
+
+      <div class="nav-overlay" id="navOverlay">
+        <i class="bi bi-x close-btn" id="closeBtn"></i>
+
+        <div class="mobilenavlinks">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="properties.html">Properties</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="agents.html">Agents</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+
+          <a class="nav-link mobile_dropdown" href="#">
+            More Pages <i id="drop1" class="bi bi-chevron-down"></i>
+            <div class="mdc mobile_dropdown_content1">
+              <a class="nav-link" href="property_details.html">Property Details</a>
+              <a class="nav-link" href="service_details.html">Service Details</a>
+              <a class="nav-link" href="agent_profile.html">Agent Profile</a>
+              <a class="nav-link" href="blog_details.html">Blog Details</a>
+              <a class="nav-link" href="terms.html">Terms</a>
+              <a class="nav-link" href="privacy.html">Privacy</a>
+              <a class="nav-link" href="404.html">404</a>
+            </div>
+          </a>
+
+          <a class="nav-link mobile_dropdown" href="#">
+            Dropdown <i id="drop2" class="bi bi-chevron-down"></i>
+
+            <div class="mdc mobile_dropdown_content2">
+              <a class="nav-link" href="#">Dropdown 1</a>
+
+              <a class="nav-link mobile_dropdown" href="#">
+                Deep Dropdown<i id="drop3" class="bi bi-chevron-down"></i>
+                <div class="mdc mobile_deepdropdown_content">
+                  <a class="nav-link" href="#">Deep Dropdown 1</a>
+                  <a class="nav-link" href="#">Deep Dropdown 2</a>
+                  <a class="nav-link" href="#">Deep Dropdown 3</a>
+                  <a class="nav-link" href="#">Deep Dropdown 4</a>
+                  <a class="nav-link" href="#">Deep Dropdown 5</a>
+                </div>
+              </a>
+
+              <a class="nav-link" href="#">Dropdown 2</a>
+              <a class="nav-link" href="#">Dropdown 3</a>
+              <a class="nav-link" href="#">Dropdown 4</a>
+            </div>
+          </a>
+
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="common_hero">
+      <div class="common_hero_head animate-on-scroll slide-up">
+        <h1>Agents</h1>
+      </div>
+      <div class="common_hero_content animate-on-scroll slide-up">
+        <p>
+          Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo
+          odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum
+          debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat ipsum
+          dolorem.
+        </p>
+      </div>
+    </div>
+    <div class="common_hero_bottom">
+      <a class="animate-on-scroll slide-left" href="index.html">Home</a>
+      <p class="animate-on-scroll slide-left"><span>/</span>Agents</p>
+    </div>
+
+    <div class="agents_section1">
+      <div class="agents_container1">
+        <div class="agents_container1_img animate-on-scroll slide-left">
+          <img src="assets/img/agent_section1_img.webp" alt="" />
+
+          <div class="agents_container1_img_btn">
+            <button>Top Seller</button>
+          </div>
+        </div>
+
+        <div class="agents_container1_right">
+          <div
+            class="agents_container1_right_head animate-on-scroll slide-right"
+          >
+            <h1>Emily Rodriguez</h1>
+            <h3>Senior Real Estate Advisor</h3>
+          </div>
+          <div
+            class="agents_container1_right_top_btn animate-on-scroll slide-right"
+          >
+            <button>Luxury Homes</button>
+            <button>Investment Properties</button>
+            <button>First-Time Buyers</button>
+          </div>
+          <div
+            class="agents_container1_right_content animate-on-scroll slide-right"
+          >
+            <p>
+              "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation."
+            </p>
+          </div>
+          <div
+            class="agents_container1_right_increment animate-on-scroll slide-right"
+          >
+            <div class="agents_container1_right_increment_card">
+              <h1><span id="inc18">00</span>+</h1>
+              <p>Properties Sold</p>
+            </div>
+
+            <div class="agents_container1_right_increment_card">
+              <h1>$<span id="inc19">00</span>M</h1>
+              <p>Total Sales</p>
+            </div>
+
+            <div class="agents_container1_right_increment_card">
+              <h1><span id="inc20">00</span></h1>
+              <p>Years Experience</p>
+            </div>
+          </div>
+
+          <div
+            class="agents_container1_right_contact_details animate-on-scroll slide-right"
+          >
+            <p><i class="bi bi-telephone"></i>+1 (555) 234-5678</p>
+            <p><i class="bi bi-envelope"></i>emily.rodriguez@example.com</p>
+            <p><i class="bi bi-geo-alt"></i>Downtown Miami Office</p>
+          </div>
+
+          <div
+            class="agents_container1_right_icons animate-on-scroll slide-right"
+          >
+            <div class="agents_container1_right_icon">
+              <i class="bi bi-linkedin"></i>
+            </div>
+
+            <div class="agents_container1_right_icon">
+              <i class="bi bi-facebook"></i>
+            </div>
+            <div class="agents_container1_right_icon">
+              <i class="bi bi-instagram"></i>
+            </div>
+            <div class="agents_container1_right_icon">
+              <i class="bi bi-twitter"></i>
+            </div>
+          </div>
+
+          <div
+            class="agents_container1_right_bottom_btns animate-on-scroll slide-right"
+          >
+            <button>View My Listings</button>
+            <button>Schedule Consultation</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="agents_section2">
+      <div class="agents_section2_head animate-on-scroll slide-up">
+        <h1>Our Expert Team</h1>
+      </div>
+      <div class="agents_section2_content animate-on-scroll slide-up">
+        <p>
+          Meet our dedicated professionals who are committed to helping you find
+          your perfect home or sell your property at the best value.
+        </p>
+      </div>
+      <div class="agents_container2">
+        <div
+          class="agents_container2_card_foranimation animate-on-scroll slide-left"
+        >
+          <div class="agents_container2_card">
+            <div class="agents_container2_card_img">
+              <img src="assets/img/agents_container2img.webp" alt="" />
+
+              <div class="agents_container2_card_img_overlay">
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="agents_container2_card_img_content">
+              <h2>Michael Chen</h2>
+              <h3>Property Consultant</h3>
+              <p><i class="bi bi-geo-alt"></i>Brooklyn Heights</p>
+              <div class="agents_container2_card_img_content_language">
+                <button>English</button>
+                <button>Mandarin</button>
+              </div>
+              <div class="agents_container2_card_img_content_btn">
+                <button>View Listings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="agents_container2_card_foranimation animate-on-scroll slide-left"
+        >
+          <div class="agents_container2_card">
+            <div class="agents_container2_card_img">
+              <img src="assets/img/real_state_img3.webp" alt="" />
+
+              <div class="agents_container2_card_img_overlay_btn">
+                <button>Verified</button>
+              </div>
+
+              <div class="agents_container2_card_img_overlay">
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="agents_container2_card_img_content">
+              <h2>Sarah Johnson</h2>
+              <h3>Commercial Specialist</h3>
+              <p><i class="bi bi-geo-alt"></i>Manhattan</p>
+              <div class="agents_container2_card_img_content_language">
+                <button>English</button>
+                <button>Spanish</button>
+              </div>
+              <div class="agents_container2_card_img_content_btn">
+                <button>View Listings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="agents_container2_card_foranimation animate-on-scroll slide-right"
+        >
+          <div class="agents_container2_card">
+            <div class="agents_container2_card_img">
+              <img src="assets/img/heroagent.webp" alt="" />
+
+              <div class="agents_container2_card_img_overlay">
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="agents_container2_card_img_content">
+              <h2>David Martinez</h2>
+              <h3>Luxury Home Advisor</h3>
+              <p><i class="bi bi-geo-alt"></i>Upper East Side</p>
+              <div class="agents_container2_card_img_content_language">
+                <button>English</button>
+                <button>French</button>
+              </div>
+              <div class="agents_container2_card_img_content_btn">
+                <button>View Listings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="agents_container2_card_foranimation animate-on-scroll slide-right"
+        >
+          <div class="agents_container2_card">
+            <div class="agents_container2_card_img">
+              <img src="assets/img/featured_agent1.webp" alt="" />
+              <div class="agents_container2_card_img_overlay_btn">
+                <button>New Agent</button>
+              </div>
+
+              <div class="agents_container2_card_img_overlay">
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="agents_container2_card_img_overlay_icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="agents_container2_card_img_content">
+              <h2>Lisa Thompson</h2>
+              <h3>Residential Specialist</h3>
+              <p><i class="bi bi-geo-alt"></i>Queens</p>
+              <div class="agents_container2_card_img_content_language">
+                <button>English</button>
+              </div>
+              <div class="agents_container2_card_img_content_btn">
+                <button>View Listings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr style="width: 100%; height: 1px; background: #d9e1e3; border: none" />
+
+    <div class="footer_section">
+      <div class="footer_column1 animate-on-scroll slide-left">
+        <h1>TheProperty</h1>
+        <p>
+          Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+          posuere cubilia curae. Donec velit neque auctor sit amet aliquam vel
+          ullamcorper sit amet ligula.
+        </p>
+        <h2>Stay Updated</h2>
+        <form action="">
+          <div class="email_inp">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit"><i class="bi bi-send"></i></button>
+          </div>
+        </form>
+      </div>
+      <div class="footer_column2 animate-on-scroll slide-up">
+        <h1>Company</h1>
+        <a href="#"><i class="bi bi-chevron-right"></i> About</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Careers</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Press</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Blog</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Contact</a>
+      </div>
+      <div class="footer_column3 animate-on-scroll slide-up">
+        <h1>Solutions</h1>
+
+        <a href="#"><i class="bi bi-chevron-right"></i> Digital Strategy</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Cloud Computing</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Data Analytics</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> AI Solutions</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Cybersecurity</a>
+      </div>
+      <div class="footer_column4 animate-on-scroll slide-right">
+        <h1>Get in Touch</h1>
+        <p>
+          <i class="bi bi-geo-alt"></i>Malwani Block 5, Malad(W) Mumbai-400095,
+          Maharashtra India
+        </p>
+
+        <p><i class="bi bi-telephone"></i> +91 8850534207</p>
+        <p><i class="bi bi-envelope"></i> mouryaa201@gmail.com</p>
+
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer_bottom">
+      <div class="footer_bottom_left animate-on-scroll slide-left">
+        <p>© Copyright <strong>MyWebsite</strong> All Rights Reserved</p>
+      </div>
+      <div class="footer_bottom_right animate-on-scroll slide-right">
+        <div class="footer_bottom_top">
+          <p>Privacy Policy</p>
+          <p>Terms of Service</p>
+          <p>Cookie Policy</p>
+        </div>
+        <div class="footer_bottom_bottom">
+          <p>Designed by <strong style="color: #ffffff">Abhishek</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="scroll_top"> <i class="bi bi-arrow-up-short"></i></a>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>

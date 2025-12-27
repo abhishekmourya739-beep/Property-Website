@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TheProperty</title>
+
+    <link rel="stylesheet" href="assets/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body style="background-color: #ffffff">
+    <div class="navbar">
+      <div class="navtop">
+        <div class="navtop1">
+          <div class="navtop1_img">
+            <img src="assets/img/navtopimg.png" alt="" />
+          </div>
+
+          <div class="icons">
+            <i class="bi bi-display"></i>
+            <i class="bi bi-tablet"></i>
+            <i class="bi bi-phone"></i>
+          </div>
+        </div>
+        <div class="navtop2">
+          <i class="bi bi-chevron-left"></i><span>TheProperty</span>
+          <i class="bi bi-chevron-right"></i>
+        </div>
+        <div class="navtop3">
+          <i class="bi bi-box-arrow-up-right"></i>
+
+          <button>
+            <span><i class="bi bi-download"></i></span>DOWNLOAD
+          </button>
+        </div>
+      </div>
+
+      <div class="navbottom">
+        <div class="navlogo">
+          <h1>TheProperty</h1>
+        </div>
+
+        <ul class="navlinks">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="properties.html">Properties</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="agents.html">Agents</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+
+          <li class="dropdown">
+            <a class="nav-link" href="#"
+              >More Pages<i class="bi bi-chevron-down"></i
+            ></a>
+
+            <ul class="dropdown_content">
+              <li>
+                <a class="nav-link" href="property_details.html"
+                  >Property Details</a
+                >
+              </li>
+              <li>
+                <a class="nav-link" href="service_details.html"
+                  >Service Details</a
+                >
+              </li>
+              <li>
+                <a class="nav-link" href="agent_profile.html">Agent Profile</a>
+              </li>
+              <li>
+                <a class="nav-link" href="blog_details.html">Blog Details</a>
+              </li>
+              <li><a class="nav-link" href="terms.html">Terms</a></li>
+              <li><a class="nav-link" href="privacy.html">Privacy</a></li>
+              <li><a class="nav-link" href="404.html">404</a></li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a class="nav-link" href="#"
+              >Dropdown<i class="bi bi-chevron-down"></i
+            ></a>
+
+            <ul class="dropdown_content">
+              <li><a class="nav-link" href="#">Dropdown 1</a></li>
+
+              <li class="deep_dropdown">
+                <a class="nav-link" href="#"
+                  >Deep Dropdown<i class="bi bi-chevron-down"></i
+                ></a>
+                <ul class="deep_dropdown_content">
+                  <li><a class="nav-link" href="#">Deep Dropdown 1</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 2</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 3</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 4</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+
+              <li><a class="nav-link" href="#">Dropdown 2</a></li>
+              <li><a class="nav-link" href="#">Dropdown 3</a></li>
+              <li><a class="nav-link" href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><button>Get Started</button></li>
+          <li>
+            <i
+              id="hamburger"
+              class="mobile-nav-toggle d-xl-none bi bi-list"
+            ></i>
+          </li>
+        </ul>
+      </div>
+
+      <div class="nav-overlay" id="navOverlay">
+        <i class="bi bi-x close-btn" id="closeBtn"></i>
+
+        <div class="mobilenavlinks">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="properties.html">Properties</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="agents.html">Agents</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+
+          <a class="nav-link mobile_dropdown" href="#">
+            More Pages <i id="drop1" class="bi bi-chevron-down"></i>
+            <div class="mdc mobile_dropdown_content1">
+              <a class="nav-link" href="property_details.html"
+                >Property Details</a
+              >
+              <a class="nav-link" href="service_details.html"
+                >Service Details</a
+              >
+              <a class="nav-link" href="agent_profile.html">Agent Profile</a>
+              <a class="nav-link" href="blog_details.html">Blog Details</a>
+              <a class="nav-link" href="terms.html">Terms</a>
+              <a class="nav-link" href="privacy.html">Privacy</a>
+              <a class="nav-link" href="404.html">404</a>
+            </div>
+          </a>
+
+          <a class="nav-link mobile_dropdown" href="#">
+            Dropdown <i id="drop2" class="bi bi-chevron-down"></i>
+
+            <div class="mdc mobile_dropdown_content2">
+              <a class="nav-link" href="#">Dropdown 1</a>
+
+              <a class="nav-link mobile_dropdown" href="#">
+                Deep Dropdown<i id="drop3" class="bi bi-chevron-down"></i>
+                <div class="mdc mobile_deepdropdown_content">
+                  <a class="nav-link" href="#">Deep Dropdown 1</a>
+                  <a class="nav-link" href="#">Deep Dropdown 2</a>
+                  <a class="nav-link" href="#">Deep Dropdown 3</a>
+                  <a class="nav-link" href="#">Deep Dropdown 4</a>
+                  <a class="nav-link" href="#">Deep Dropdown 5</a>
+                </div>
+              </a>
+
+              <a class="nav-link" href="#">Dropdown 2</a>
+              <a class="nav-link" href="#">Dropdown 3</a>
+              <a class="nav-link" href="#">Dropdown 4</a>
+            </div>
+          </a>
+
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="common_hero">
+      <div class="common_hero_head animate-on-scroll slide-up">
+        <h1>Property Details</h1>
+      </div>
+      <div class="common_hero_content animate-on-scroll slide-up">
+        <p>
+          Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo
+          odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum
+          debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat ipsum
+          dolorem.
+        </p>
+      </div>
+    </div>
+    <div class="common_hero_bottom">
+      <a class="animate-on-scroll slide-left" href="index.html">Home</a>
+      <p class="animate-on-scroll slide-left"><span>/</span>Property Details</p>
+    </div>
+
+    <div class="property_details_section1">
+      <div class="property_details_conatiner1">
+        <div class="property_details_conatiner1_left">
+          <div
+            class="property_details_conatiner1_left_main_img animate-on-scroll slide-left"
+          >
+            <img
+              id="main_img_for_zoom"
+              src="assets/img/property_details_img1.webp"
+              alt=""
+            />
+
+            <div class="property_details_conatiner1_left_main_img_arrows">
+              <div
+                class="property_details_conatiner1_left_main_img_arrows_left no_zoom"
+              >
+                <i class="fas fa-chevron-left left-arrow no_zoom"></i>
+              </div>
+
+              <div
+                class="property_details_conatiner1_left_main_img_arrows_right no_zoom"
+              >
+                <i class="fas fa-chevron-right right-arrow no_zoom"></i>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="property_details_conatiner1_left_img_container animate-on-scroll slide-up"
+          >
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img1.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img2.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img3.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img4.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img5.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img6.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img7.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img8.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img9.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img10.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img11.webp" alt="" />
+            </div>
+            <div class="property_details_conatiner1_left_img_container_img">
+              <img src="assets/img/property_details_img12.webp" alt="" />
+            </div>
+          </div>
+          <hr
+            style="
+              border: none;
+              height: 1px;
+              background-color: #e5e5e5;
+              opacity: 0.8;
+            "
+          />
+
+          <div
+            class="property_details_conatiner1_left_about_this_property_section"
+          >
+            <div
+              class="property_details_conatiner1_left_about_this_property_section_head animate-on-scroll slide-up"
+            >
+              <h1>About This Property</h1>
+            </div>
+            <div
+              class="property_details_conatiner1_left_about_this_property_section_content"
+            >
+              <p class="animate-on-scroll slide-up">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
+              </p>
+
+              <p class="animate-on-scroll slide-up">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident, sunt in culpa qui officia deserunt
+                mollit anim id est laborum. Sed ut perspiciatis unde omnis iste
+                natus error sit voluptatem accusantium doloremque laudantium.
+              </p>
+              <p class="animate-on-scroll slide-up">
+                Totam rem aperiam, eaque ipsa quae ab illo inventore veritatis
+                et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim
+                ipsam voluptatem quia voluptas sit aspernatur aut odit aut
+                fugit.
+              </p>
+            </div>
+          </div>
+
+          <hr
+            style="
+              border: none;
+              height: 1px;
+              background-color: #e5e5e5;
+              opacity: 0.8;
+            "
+          />
+
+          <div class="property_details_conatiner1_left_amenties">
+            <div
+              class="property_details_conatiner1_left_amenties_head animate-on-scroll slide-left"
+            >
+              <h1>Amenities & Features</h1>
+            </div>
+            <div class="property_details_conatiner1_left_amenties_box">
+              <div
+                class="property_details_conatiner1_left_amenties_box_interior animate-on-scroll slide-up"
+              >
+                <div
+                  class="property_details_conatiner1_left_amenties_box_interior_head"
+                >
+                  <h2>Interior Features</h2>
+                </div>
+                <div
+                  class="property_details_conatiner1_left_amenties_box_interior_content"
+                >
+                  <p><i class="bi bi-check-circle"></i>Hardwood Floors</p>
+                  <p><i class="bi bi-check-circle"></i>Updated Kitchen</p>
+                  <p><i class="bi bi-check-circle"></i>Walk-in Closets</p>
+                  <p>
+                    <i class="bi bi-check-circle"></i>Central Air Conditioning
+                  </p>
+                  <p><i class="bi bi-check-circle"></i>Fireplace</p>
+                  <p><i class="bi bi-check-circle"></i>High Ceilings</p>
+                </div>
+              </div>
+
+              <div
+                class="property_details_conatiner1_left_amenties_box_exterior animate-on-scroll slide-up"
+              >
+                <div
+                  class="property_details_conatiner1_left_amenties_box_interior_head"
+                >
+                  <h2>Exterior Features</h2>
+                </div>
+                <div
+                  class="property_details_conatiner1_left_amenties_box_interior_content"
+                >
+                  <p><i class="bi bi-check-circle"></i>2-Car Garage</p>
+                  <p><i class="bi bi-check-circle"></i>Swimming Pool</p>
+                  <p><i class="bi bi-check-circle"></i>Garden</p>
+                  <p><i class="bi bi-check-circle"></i>Patio/Deck</p>
+                  <p><i class="bi bi-check-circle"></i>Security System</p>
+                  <p><i class="bi bi-check-circle"></i>Sprinkler System</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <hr
+            style="
+              border: none;
+              height: 1px;
+              background-color: #e5e5e5;
+              opacity: 0.8;
+            "
+          />
+
+          <div class="property_details_conatiner1_left_location">
+            <div
+              class="property_details_conatiner1_left_location_head animate-on-scroll slide-left"
+            >
+              <h1>Location</h1>
+            </div>
+            <div
+              class="property_details_conatiner1_left_location_iframe animate-on-scroll slide-up"
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5945.49722747394!2d-87.731879!3d41.833711!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2c3cd0f4cbed%3A0xafe0a6ad09c0c000!2sChicago%2C%20IL!5e0!3m2!1sen!2sus!4v1765523041896!5m2!1sen!2sus"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div
+              class="property_details_conatiner1_left_location_content animate-on-scroll slide-up"
+            >
+              <h1>Neighborhood Information</h1>
+              <p>
+                Located in the heart of downtown, this property offers easy
+                access to shopping, dining, and entertainment. Public
+                transportation and major highways are just minutes away.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="property_details_conatiner1_right">
+          <div
+            class="property_details_conatiner1_right_head animate-on-scroll slide-right"
+          >
+            <h1>$875,000</h1>
+          </div>
+
+          <div
+            class="property_details_conatiner1_right_head_btn animate-on-scroll slide-right"
+          >
+            <button>FOR SALE</button>
+          </div>
+
+          <div
+            class="property_details_conatiner1_right_head_content animate-on-scroll slide-right"
+          >
+            <h2>1234 Maple Street</h2>
+            <p>Chicago, IL 60601</p>
+          </div>
+
+          <hr
+            style="
+              border: none;
+              height: 1px;
+              background-color: #e5e5e5;
+              opacity: 0.8;
+            "
+          />
+
+          <div
+            class="property_details_conatiner1_right_features animate-on-scroll slide-right"
+          >
+            <div class="property_details_conatiner1_right_features_card">
+              <div class="property_details_conatiner1_right_features_card_icon">
+                <i class="bi bi-house"></i>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_features_card_content"
+              >
+                <h2>4</h2>
+                <p>Bedrooms</p>
+              </div>
+            </div>
+
+            <div class="property_details_conatiner1_right_features_card">
+              <div class="property_details_conatiner1_right_features_card_icon">
+                <i class="bi bi-droplet"></i>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_features_card_content"
+              >
+                <h2>3</h2>
+                <p>Bathrooms</p>
+              </div>
+            </div>
+
+            <div class="property_details_conatiner1_right_features_card">
+              <div class="property_details_conatiner1_right_features_card_icon">
+                <i class="bi bi-rulers"></i>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_features_card_content"
+              >
+                <h2>2,450</h2>
+                <p>sqft</p>
+              </div>
+            </div>
+
+            <div class="property_details_conatiner1_right_features_card">
+              <div class="property_details_conatiner1_right_features_card_icon">
+                <i class="bi bi-tree"></i>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_features_card_content"
+              >
+                <h2>0.25</h2>
+                <p>acre lot</p>
+              </div>
+            </div>
+
+            <div class="property_details_conatiner1_right_features_card">
+              <div class="property_details_conatiner1_right_features_card_icon">
+                <i class="bi bi-calendar"></i>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_features_card_content"
+              >
+                <h2>2018</h2>
+                <p>year built</p>
+              </div>
+            </div>
+
+            <div class="property_details_conatiner1_right_features_card">
+              <div class="property_details_conatiner1_right_features_card_icon">
+                <i class="bi bi-car-front"></i>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_features_card_content"
+              >
+                <h2>2</h2>
+                <p>garage</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="property_details_conatiner1_right_profile_foranimation animate-on-scroll slide-up"
+          >
+            <div class="property_details_conatiner1_right_profile">
+              <div class="property_details_conatiner1_right_profile_img">
+                <img src="assets/img/real_state_img3.webp" alt="" />
+              </div>
+              <div class="property_details_conatiner1_right_profile_content">
+                <h2>Sarah Johnson</h2>
+                <p>Licensed Real Estate Agent</p>
+                <p><i class="bi bi-telephone"></i>+1 (555) 123-4567</p>
+                <p><i class="bi bi-envelope"></i>sarah@example.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="property_details_conatiner1_right_form">
+            <form action="">
+              <div
+                class="property_details_conatiner1_right_form_head animate-on-scroll slide-up"
+              >
+                <h2>Schedule a tour</h2>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_form_name animate-on-scroll slide-up"
+              >
+                <input type="text" placeholder="Your Name" required />
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_form_email animate-on-scroll slide-up"
+              >
+                <input type="email" placeholder="Your Email" required />
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_form_phone animate-on-scroll slide-up"
+              >
+                <input type="tel" placeholder="Your Phone" required />
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_form_subject animate-on-scroll slide-up"
+              >
+                <input
+                  type="text"
+                  placeholder="Schedule a Tour for date: "
+                  value="Schedule a Tour for date: "
+                  required
+                />
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_form_message animate-on-scroll slide-up"
+              >
+                <textarea
+                  name=""
+                  placeholder="Your Message"
+                  id=""
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+
+              <div
+                class="property_details_conatiner1_right_form_btn animate-on-scroll slide-up"
+              >
+                <button type="submit">SCHEDULE TOUR</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="property_details_conatiner1_right_bottom_icons">
+            <div
+              class="property_details_conatiner1_right_bottom_icons_head animate-on-scroll slide-up"
+            >
+              <h1>Share This Property</h1>
+            </div>
+
+            <div class="share_buttons animate-on-scroll slide-up">
+              <a href="#" class="share_btn facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" class="share_btn twitter"
+                ><i class="bi bi-twitter"></i
+              ></a>
+              <a href="#" class="share_btn whatsapp"
+                ><i class="bi bi-whatsapp"></i
+              ></a>
+              <a href="#" class="share_btn email"
+                ><i class="bi bi-envelope"></i
+              ></a>
+              <a href="#" class="share_btn print"
+                ><i class="bi bi-printer"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr style="width: 100%; height: 1px; background: #d9e1e3; border: none" />
+    <div class="footer_section">
+      <div class="footer_column1 animate-on-scroll slide-left">
+        <h1>TheProperty</h1>
+        <p>
+          Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+          posuere cubilia curae. Donec velit neque auctor sit amet aliquam vel
+          ullamcorper sit amet ligula.
+        </p>
+        <h2>Stay Updated</h2>
+        <form action="">
+          <div class="email_inp">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit"><i class="bi bi-send"></i></button>
+          </div>
+        </form>
+      </div>
+      <div class="footer_column2 animate-on-scroll slide-up">
+        <h1>Company</h1>
+        <a href="#"><i class="bi bi-chevron-right"></i> About</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Careers</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Press</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Blog</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Contact</a>
+      </div>
+      <div class="footer_column3 animate-on-scroll slide-up">
+        <h1>Solutions</h1>
+
+        <a href="#"><i class="bi bi-chevron-right"></i> Digital Strategy</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Cloud Computing</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Data Analytics</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> AI Solutions</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Cybersecurity</a>
+      </div>
+      <div class="footer_column4 animate-on-scroll slide-right">
+        <h1>Get in Touch</h1>
+        <p>
+          <i class="bi bi-geo-alt"></i>Malwani Block 5, Malad(W) Mumbai-400095,
+          Maharashtra India
+        </p>
+
+        <p><i class="bi bi-telephone"></i> +91 8850534207</p>
+        <p><i class="bi bi-envelope"></i> mouryaa201@gmail.com</p>
+
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer_bottom">
+      <div class="footer_bottom_left animate-on-scroll slide-left">
+        <p>© Copyright <strong>MyWebsite</strong> All Rights Reserved</p>
+      </div>
+      <div class="footer_bottom_right animate-on-scroll slide-right">
+        <div class="footer_bottom_top">
+          <p>Privacy Policy</p>
+          <p>Terms of Service</p>
+          <p>Cookie Policy</p>
+        </div>
+        <div class="footer_bottom_bottom">
+          <p>Designed by <strong style="color: #ffffff">Abhishek</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="scroll_top"> <i class="bi bi-arrow-up-short"></i></a>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>

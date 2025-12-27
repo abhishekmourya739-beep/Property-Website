@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TheProperty</title>
+
+    <link rel="stylesheet" href="assets/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+   <div class="navbar">
+      <div class="navtop">
+        <div class="navtop1">
+          <div class="navtop1_img">
+            <img src="assets/img/navtopimg.png" alt="" />
+          </div>
+
+          <div class="icons">
+            <i class="bi bi-display"></i>
+            <i class="bi bi-tablet"></i>
+            <i class="bi bi-phone"></i>
+          </div>
+        </div>
+        <div class="navtop2">
+          <i class="bi bi-chevron-left"></i><span>TheProperty</span>
+          <i class="bi bi-chevron-right"></i>
+        </div>
+        <div class="navtop3">
+          <i class="bi bi-box-arrow-up-right"></i>
+
+          <button>
+            <span><i class="bi bi-download"></i></span>DOWNLOAD
+          </button>
+        </div>
+      </div>
+
+      <div class="navbottom">
+        <div class="navlogo">
+          <h1>TheProperty</h1>
+        </div>
+
+        <ul class="navlinks">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="properties.html">Properties</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="agents.html">Agents</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+
+          <li class="dropdown">
+            <a class="nav-link" href="#"
+              >More Pages<i class="bi bi-chevron-down"></i
+            ></a>
+
+            <ul class="dropdown_content">
+              <li>
+                <a class="nav-link" href="property_details.html"
+                  >Property Details</a
+                >
+              </li>
+              <li>
+                <a class="nav-link" href="service_details.html"
+                  >Service Details</a
+                >
+              </li>
+              <li>
+                <a class="nav-link" href="agent_profile.html">Agent Profile</a>
+              </li>
+              <li>
+                <a class="nav-link" href="blog_details.html">Blog Details</a>
+              </li>
+              <li><a class="nav-link" href="terms.html">Terms</a></li>
+              <li><a class="nav-link" href="privacy.html">Privacy</a></li>
+              <li><a class="nav-link" href="404.html">404</a></li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a class="nav-link" href="#"
+              >Dropdown<i class="bi bi-chevron-down"></i
+            ></a>
+
+            <ul class="dropdown_content">
+              <li><a class="nav-link" href="#">Dropdown 1</a></li>
+
+              <li class="deep_dropdown">
+                <a class="nav-link" href="#"
+                  >Deep Dropdown<i class="bi bi-chevron-down"></i
+                ></a>
+                <ul class="deep_dropdown_content">
+                  <li><a class="nav-link" href="#">Deep Dropdown 1</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 2</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 3</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 4</a></li>
+                  <li><a class="nav-link" href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+
+              <li><a class="nav-link" href="#">Dropdown 2</a></li>
+              <li><a class="nav-link" href="#">Dropdown 3</a></li>
+              <li><a class="nav-link" href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li><button>Get Started</button></li>
+          <li>
+            <i
+              id="hamburger"
+              class="mobile-nav-toggle d-xl-none bi bi-list"
+            ></i>
+          </li>
+        </ul>
+      </div>
+
+      <div class="nav-overlay" id="navOverlay">
+        <i class="bi bi-x close-btn" id="closeBtn"></i>
+
+        <div class="mobilenavlinks">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="properties.html">Properties</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="agents.html">Agents</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+
+          <a class="nav-link mobile_dropdown" href="#">
+            More Pages <i id="drop1" class="bi bi-chevron-down"></i>
+            <div class="mdc mobile_dropdown_content1">
+              <a class="nav-link" href="property_details.html">Property Details</a>
+              <a class="nav-link" href="service_details.html">Service Details</a>
+              <a class="nav-link" href="agent_profile.html">Agent Profile</a>
+              <a class="nav-link" href="blog_details.html">Blog Details</a>
+              <a class="nav-link" href="terms.html">Terms</a>
+              <a class="nav-link" href="privacy.html">Privacy</a>
+              <a class="nav-link" href="404.html">404</a>
+            </div>
+          </a>
+
+          <a class="nav-link mobile_dropdown" href="#">
+            Dropdown <i id="drop2" class="bi bi-chevron-down"></i>
+
+            <div class="mdc mobile_dropdown_content2">
+              <a class="nav-link" href="#">Dropdown 1</a>
+
+              <a class="nav-link mobile_dropdown" href="#">
+                Deep Dropdown<i id="drop3" class="bi bi-chevron-down"></i>
+                <div class="mdc mobile_deepdropdown_content">
+                  <a class="nav-link" href="#">Deep Dropdown 1</a>
+                  <a class="nav-link" href="#">Deep Dropdown 2</a>
+                  <a class="nav-link" href="#">Deep Dropdown 3</a>
+                  <a class="nav-link" href="#">Deep Dropdown 4</a>
+                  <a class="nav-link" href="#">Deep Dropdown 5</a>
+                </div>
+              </a>
+
+              <a class="nav-link" href="#">Dropdown 2</a>
+              <a class="nav-link" href="#">Dropdown 3</a>
+              <a class="nav-link" href="#">Dropdown 4</a>
+            </div>
+          </a>
+
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero_section">
+      <div class="hero_container">
+        <div class="hero_left">
+          <div class="hero_badge animate-on-scroll slide-left">
+            <button><i class="bi bi-star-fill"></i>Premium Properties</button>
+          </div>
+          <div class="hero_left_head animate-on-scroll slide-left">
+            <h1>Discover Your Perfect Home in the Heart of the City</h1>
+          </div>
+
+          <div class="hero_left_content animate-on-scroll slide-left">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Browse
+              thousands of verified listings from trusted agents.
+            </p>
+          </div>
+
+          <div class="hero_left_form animate-on-scroll slide-up">
+            <form action="">
+              <div class="input">
+                <input type="text" id="location" required />
+                <label for="location">Location</label>
+              </div>
+
+              <div class="select">
+                <div class="type">
+                  <select name="property" id="property_type" required>
+                    <option value="">Select Type</option>
+                    <option value="house">House</option>
+                    <option value="house">Apartment</option>
+                    <option value="house">Condo</option>
+                    <option value="house">Townhouse</option>
+                    <option value="house">Land</option>
+                  </select>
+                  <label for="property_type">Property Type</label>
+                </div>
+                <div class="range">
+                  <select id="price_range" name="price_range" required="">
+                    <option value="">Price Range</option>
+                    <option value="0-200000">Under $200K</option>
+                    <option value="200000-500000">$200K - $500K</option>
+                    <option value="500000-800000">$500K - $800K</option>
+                    <option value="800000-1200000">$800K - $1.2M</option>
+                    <option value="1200000+">Above $1.2M</option>
+                  </select>
+
+                  <label for="price_range">Price Range </label>
+                </div>
+                <div class="bedroom">
+                  <select id="bedrooms" name="bedrooms">
+                    <option value="">Bedrooms</option>
+                    <option value="1">1 Bedroom</option>
+                    <option value="2">2 Bedrooms</option>
+                    <option value="3">3 Bedrooms</option>
+                    <option value="4">4 Bedrooms</option>
+                    <option value="5+">5+ Bedrooms</option>
+                  </select>
+                  <label for="bedrooms">Bedrooms</label>
+                </div>
+                <div class="bathroom">
+                  <select id="bathrooms" name="bathrooms">
+                    <option value="">Bathrooms</option>
+                    <option value="1">1 Bathroom</option>
+                    <option value="2">2 Bathrooms</option>
+                    <option value="3">3 Bathrooms</option>
+                    <option value="4+">4+ Bathrooms</option>
+                  </select>
+                  <label for="bathrooms">Bathrooms</label>
+                </div>
+              </div>
+
+              <div class="submit">
+                <button type="submit">
+                  <i class="bi bi-search"></i>
+                  Search Properties
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="hero_increment animate-on-scroll slide-up">
+            <div class="inc_card">
+              <h1><span id="inc1">0</span>+</h1>
+              <p>Properties Listed</p>
+            </div>
+            <div class="inc_card">
+              <h1><span id="inc2">0</span>+</h1>
+              <p>Verified Agents</p>
+            </div>
+            <div class="inc_card">
+              <h1><span id="inc3">0</span>%</h1>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero_right animate-on-scroll slide-right">
+          <div class="hero_right_img">
+            <img src="assets/img/heroimg1.webp" alt="hero" />
+          </div>
+          <div class="float_img">
+            <img src="assets/img/heroimg2.webp" alt="" />
+          </div>
+          <div class="property_tag">
+            <h1>$850,000</h1>
+            <p>FEATURED</p>
+          </div>
+          <div class="float_card">
+            <div class="float_card_left">
+              <img src="assets/img/heroagent.webp" alt="" />
+            </div>
+            <div class="float_card_right">
+              <h5>Sarah Johnson</h5>
+              <p>Top Real Estate Agent</p>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <span>4.9 (127 reviews)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="realstate_section">
+      <div class="realstate_left">
+        <div class="realstate_left_btn animate-on-scroll slide-left">
+          <button><i class="bi bi-buildings"></i> Premium Real Estate</button>
+        </div>
+        <div class="realstate_left_head animate-on-scroll slide-left">
+          <h1>Transforming Real Estate Dreams Into Reality</h1>
+        </div>
+        <div class="realstate_left_content animate-on-scroll slide-left">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit sed do
+            eiusmod tempor incididunt ut labore dolore magna aliqua. Enim ad
+            minim veniam quis nostrud exercitation ullamco laboris nisi ut
+            aliquip consequat.
+          </p>
+        </div>
+        <div class="realstate_left_increment animate-on-scroll slide-up">
+          <div class="realstate_inc">
+            <h1><span id="inc4"></span>+</h1>
+            <p>Properties Listed</p>
+          </div>
+          <div class="realstate_inc">
+            <h1><span id="inc5"></span>%</h1>
+            <p>Success Rate</p>
+          </div>
+          <div class="realstate_inc">
+            <h1><span id="inc6"></span>/7</h1>
+            <p>Client Support</p>
+          </div>
+        </div>
+
+        <div class="realstate_left_bottom">
+          <div class="realstate_left_bottom_content animate-on-scroll slide-up">
+            <p>
+              <i class="bi bi-check-circle"></i>Expert market analysis and
+              pricing strategies
+            </p>
+            <p>
+              <i class="bi bi-check-circle"></i>Personalized property matching
+              services
+            </p>
+            <p>
+              <i class="bi bi-check-circle"></i>Professional photography and
+              virtual tours
+            </p>
+          </div>
+
+          <div class="realstate_left_bottom_btns animate-on-scroll slide-up">
+            <div class="realstate_bottom_btn1">
+              <button>
+                Learn More About Us<i class="bi bi-arrow-right-circle"></i>
+              </button>
+            </div>
+
+            <div class="realstate_bottom_btn2">
+              <div class="realstate_bottom_btn2_icon">
+                <i class="bi bi-headset"></i>
+              </div>
+              <div class="realstate_bottom_btn2_content">
+                <p>Need assistance?</p>
+                <h5>+1 (555) 987-6543</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="realstate_right">
+        <div class="realstate_right_mainimg animate-on-scroll slide-right">
+          <img src="assets/img/real_state_img1.webp" alt="" />
+
+          <div class="realstate_right_floatcard">
+            <div class="realstate_floatcard_icon">
+              <i class="bi bi-award"></i>
+            </div>
+            <div class="realstate_floatcard_content">
+              <h5>12+</h5>
+              <p>Awards Won</p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="realstate_right_bottom_images animate-on-scroll slide-right"
+        >
+          <div class="realstate_right_bottom_img">
+            <img src="assets/img/real_state_img2.webp" alt="" />
+          </div>
+          <div class="realstate_right_bottom_img">
+            <img src="assets/img/real_state_img3.webp" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="featured_properties_section">
+      <div class="featured_properties_head animate-on-scroll slide-up">
+        <h1>Featured Properties</h1>
+      </div>
+      <div class="featured_properties_content animate-on-scroll slide-up">
+        <p>
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </div>
+      <div class="featured_properties_main_container">
+        <div class="featured_properties_container">
+          <div
+            class="featured_properties_left_foranimation animate-on-scroll slide-left"
+          >
+            <div class="featured_properties_left">
+              <div class="featured_properties_left_img">
+                <img src="assets/img/feature_img1.webp" alt="" />
+
+                <div class="feature_btn_top">
+                  <div class="feature_btn1">
+                    <button>FEATURED</button>
+                  </div>
+                  <div class="feature_btn2">
+                    <button>PREMIUM</button>
+                  </div>
+                </div>
+
+                <div class="feature_btn_bottom">
+                  <div class="feature_btn3">
+                    <button><i class="bi bi-door-open"></i> 5 Beds</button>
+                  </div>
+                  <div class="feature_btn4">
+                    <button><i class="bi bi-droplet"></i> 4 Baths</button>
+                  </div>
+                  <div class="feature_btn5">
+                    <button>
+                      <i class="bi bi-aspect-ratio"></i> 4,900 sq ft
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="featured_properties_left_content">
+                <div class="featured_left_flexbox">
+                  <div class="featured_left_flexbox_left">
+                    <h1>Seaside Villa with Infinity Pool</h1>
+                    <p><i class="bi bi-geo-alt-fill"></i>Coronado, CA 92118</p>
+                  </div>
+
+                  <div class="featured_left_flexbox_right">
+                    <button>$3,760,000</button>
+                  </div>
+                </div>
+
+                <div class="featured_left_bottom_content">
+                  <p>
+                    Praesent commodo cursus magna, fusce dapibus tellus ac
+                    cursus commodo, vestibulum id ligula porta felis euismod
+                    semper.
+                  </p>
+                </div>
+                <div class="featured_left_bottom_flexbox">
+                  <div class="featured_bottom_flexbox_left">
+                    <button>ARRANGE VISIT</button>
+                    <button>MORE PHOTOS</button>
+                  </div>
+
+                  <div class="featured_bottom_flexbox_right">
+                    <button>FOR SALE</button>
+                    <p>Listed 2 days ago</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured_properties_right">
+            <div
+              class="featured_properties_right_card_foranimation animate-on-scroll slide-right"
+            >
+              <div class="featured_properties_right_card">
+                <div class="featured_right_card_img">
+                  <img src="assets/img/feature_img2.webp" alt="" />
+
+                  <div class="featured_right_card_img_float_btn">
+                    <button>
+                      <i class="bi bi-lightning-charge-fill"></i> Hot
+                    </button>
+                  </div>
+                </div>
+
+                <div class="featured_right_card_content">
+                  <div class="featured_right_card_content_head">
+                    <h1>Urban Loft with Skyline Views</h1>
+                  </div>
+
+                  <div class="featured_right_card_content_icons">
+                    <p><i class="bi bi-geo"></i> Denver, CO 80203</p>
+
+                    <div class="featured_right_card_content_icons2">
+                      <p><i class="bi bi-door-open"></i> 2</p>
+                      <p><i class="bi bi-droplet"></i> 2</p>
+                      <p><i class="bi bi-rulers"></i> 1,450 sq ft</p>
+                    </div>
+                  </div>
+
+                  <div class="featured_right_card_content_bottom">
+                    <div class="featured_right_card_content_bottom_left">
+                      <h1>$689,000</h1>
+                    </div>
+
+                    <div class="featured_right_card_content_bottom_right">
+                      <button>DETAILS</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="featured_properties_right_card_foranimation animate-on-scroll slide-right"
+            >
+              <div class="featured_properties_right_card">
+                <div class="featured_right_card_img">
+                  <img src="assets/img/feature_img3.webp" alt="" />
+
+                  <div class="featured_right_card_img_float_btn">
+                    <button><i class="bi bi-star-fill"></i> New</button>
+                  </div>
+                </div>
+
+                <div class="featured_right_card_content">
+                  <div class="featured_right_card_content_head">
+                    <h1>Charming Suburban Retreat</h1>
+                  </div>
+
+                  <div class="featured_right_card_content_icons">
+                    <p><i class="bi bi-geo"></i> Austin, TX 78745</p>
+
+                    <div class="featured_right_card_content_icons2">
+                      <p><i class="bi bi-door-open"></i> 4</p>
+                      <p><i class="bi bi-droplet"></i> 3</p>
+                      <p><i class="bi bi-rulers"></i> 2,350 sq ft</p>
+                    </div>
+                  </div>
+
+                  <div class="featured_right_card_content_bottom">
+                    <div class="featured_right_card_content_bottom_left">
+                      <h1>$545,000</h1>
+                    </div>
+
+                    <div class="featured_right_card_content_bottom_right">
+                      <button>DETAILS</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="featured_properties_right_card_foranimation animate-on-scroll slide-right"
+            >
+              <div class="featured_properties_right_card">
+                <div class="featured_right_card_img">
+                  <img src="assets/img/feature_img4.webp" alt="" />
+
+                  <div class="featured_right_card_img_float_btn">
+                    <button><i class="bi bi-gem"></i> Featured</button>
+                  </div>
+                </div>
+
+                <div class="featured_right_card_content">
+                  <div class="featured_right_card_content_head">
+                    <h1>Glass-Roof Penthouse Suite</h1>
+                  </div>
+
+                  <div class="featured_right_card_content_icons">
+                    <p><i class="bi bi-geo"></i> Miami, FL 33131</p>
+
+                    <div class="featured_right_card_content_icons2">
+                      <p><i class="bi bi-door-open"></i> 3</p>
+                      <p><i class="bi bi-droplet"></i> 3</p>
+                      <p><i class="bi bi-rulers"></i> 2,120 sq ft</p>
+                    </div>
+                  </div>
+
+                  <div class="featured_right_card_content_bottom">
+                    <div class="featured_right_card_content_bottom_left">
+                      <h1>$1,290,000</h1>
+                    </div>
+
+                    <div class="featured_right_card_content_bottom_right">
+                      <button>DETAILS</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured_properties_bottom">
+          <div
+            class="featured_properties_bottom_card_foranimation animate-on-scroll slide-up"
+          >
+            <div class="featured_properties_bottom_card">
+              <div class="featured_bottom_card_img">
+                <img src="assets/img/feature_img5.webp" alt="" />
+
+                <div class="featured_bottom_card_img_float_btn">
+                  <button>Exclusive</button>
+                </div>
+              </div>
+
+              <div class="featured_bottom_card_content">
+                <div class="featured_bottom_card_content_head">
+                  <h1>Modern Courtyard Residence</h1>
+                </div>
+
+                <div class="featured_bottom_card_content_icons">
+                  <p><i class="bi bi-geo-alt"></i> Scottsdale, AZ 85251</p>
+                  <div class="featured_bottom_card_content_icons2">
+                    <p><i class="bi bi-door-open"></i> 4</p>
+                    <p><i class="bi bi-droplet"></i> 3</p>
+                    <p><i class="bi bi-aspect-ratio"></i> 2,980 sq ft</p>
+                  </div>
+                </div>
+
+                <div class="featured_bottom_card_content_bottom">
+                  <div class="featured_bottom_card_content_bottom_right">
+                    <h1>$1,025,000</h1>
+                  </div>
+
+                  <div class="featured_bottom_card_content_bottom_left">
+                    <button>View</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="featured_properties_bottom_card_foranimation animate-on-scroll slide-up"
+          >
+            <div class="featured_properties_bottom_card">
+              <div class="featured_bottom_card_img">
+                <img src="assets/img/feature_img6.webp" alt="" />
+
+                <div class="featured_bottom_card_img_float_btn">
+                  <button>Hot</button>
+                </div>
+              </div>
+
+              <div class="featured_bottom_card_content">
+                <div class="featured_bottom_card_content_head">
+                  <h1>Cozy Lakeview Townhouse</h1>
+                </div>
+
+                <div class="featured_bottom_card_content_icons">
+                  <p><i class="bi bi-geo-alt"></i> Madison, WI 53703</p>
+
+                  <div class="featured_bottom_card_content_icons2">
+                    <p><i class="bi bi-door-open"></i> 3</p>
+                    <p><i class="bi bi-droplet"></i> 2</p>
+                    <p><i class="bi bi-aspect-ratio"></i>1,780 sq ft</p>
+                  </div>
+                </div>
+
+                <div class="featured_bottom_card_content_bottom">
+                  <div class="featured_bottom_card_content_bottom_right">
+                    <h1>$429,000</h1>
+                  </div>
+
+                  <div class="featured_bottom_card_content_bottom_left">
+                    <button>View</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="featured_properties_bottom_card_foranimation animate-on-scroll slide-up"
+          >
+            <div class="featured_properties_bottom_card">
+              <div class="featured_bottom_card_img">
+                <img src="assets/img/feature_img7.webp" alt="" />
+
+                <div class="featured_bottom_card_img_float_btn">
+                  <button>New</button>
+                </div>
+              </div>
+
+              <div class="featured_bottom_card_content">
+                <div class="featured_bottom_card_content_head">
+                  <h1>Garden Home Near Downtown</h1>
+                </div>
+
+                <div class="featured_bottom_card_content_icons">
+                  <p><i class="bi bi-geo-alt"></i> Raleigh, NC 27601</p>
+
+                  <div class="featured_bottom_card_content_icons2">
+                    <p><i class="bi bi-door-open"></i> 3</p>
+                    <p><i class="bi bi-droplet"></i> 2</p>
+                    <p><i class="bi bi-aspect-ratio"></i>1,920 sq ft</p>
+                  </div>
+                </div>
+
+                <div class="featured_bottom_card_content_bottom">
+                  <div class="featured_bottom_card_content_bottom_right">
+                    <h1>$512,000</h1>
+                  </div>
+
+                  <div class="featured_bottom_card_content_bottom_left">
+                    <button>View</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="featured_services_section">
+      <div class="featured_services_head animate-on-scroll slide-up">
+        <h1>Featured Services</h1>
+      </div>
+      <div class="featured_services_content animate-on-scroll slide-up">
+        <p>
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </div>
+      <div class="featured_services_container">
+        <div
+          class="featured_services_card_foranimation animate-on-scroll slide-up"
+        >
+          <div class="featured_services_card">
+            <div class="featured_services_card_head">
+              <div class="featured_services_card_head_icon">
+                <i class="bi bi-search"></i>
+              </div>
+              <div class="featured_services_card_head_number">
+                <h1>01</h1>
+              </div>
+            </div>
+            <div class="featured_services_card_content">
+              <h1>Property Search</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipiscing elit sed
+                eiusmod tempor incididunt labore dolore magna
+              </p>
+            </div>
+
+            <div class="featured_services_card_properties">
+              <p><i class="bi bi-check2"></i> Advanced Search Filters</p>
+              <p><i class="bi bi-check2"></i>360° Virtual Tours</p>
+              <p><i class="bi bi-check2"></i>Real-time Updates</p>
+            </div>
+
+            <div class="featured_services_card_button">
+              <button>
+                Explore Properties<i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="featured_services_card_foranimation animate-on-scroll slide-up"
+        >
+          <div class="featured_services_card featured_services_card_special">
+            <div class="featured_services_card_head">
+              <div class="featured_services_card_head_icon">
+                <i class="bi bi-graph-up"></i>
+              </div>
+              <div class="featured_services_card_head_number">
+                <h1>02</h1>
+              </div>
+            </div>
+            <div class="featured_services_card_content">
+              <h1>Market Analysis</h1>
+              <p>
+                Ut enim ad minim veniam quis nostrud exercitation ullamco
+                laboris nisi aliquip commodo consequat duis aute
+              </p>
+            </div>
+
+            <div class="featured_services_card_properties">
+              <p><i class="bi bi-check2"></i> Price Trend Reports</p>
+              <p><i class="bi bi-check2"></i>Investment Insights</p>
+              <p><i class="bi bi-check2"></i>Market Forecasting</p>
+            </div>
+
+            <div class="featured_services_card_button">
+              <button>Get Analysis <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="featured_services_card_foranimation animate-on-scroll slide-up"
+        >
+          <div class="featured_services_card">
+            <div class="featured_services_card_head">
+              <div class="featured_services_card_head_icon">
+                <i class="bi bi-key"></i>
+              </div>
+              <div class="featured_services_card_head_number">
+                <h1>03</h1>
+              </div>
+            </div>
+            <div class="featured_services_card_content">
+              <h1>Property Management</h1>
+              <p>
+                Excepteur sint occaecat cupidatat non proident sunt culpa qui
+                officia deserunt mollit anim laborum sed
+              </p>
+            </div>
+
+            <div class="featured_services_card_properties">
+              <p><i class="bi bi-check2"></i>Tenant Screening</p>
+              <p><i class="bi bi-check2"></i>Rental Collection</p>
+              <p><i class="bi bi-check2"></i>Maintenance Services</p>
+            </div>
+
+            <div class="featured_services_card_button">
+              <button>Manage Now <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="featured_services_card_foranimation animate-on-scroll slide-up"
+        >
+          <div class="featured_services_card">
+            <div class="featured_services_card_head">
+              <div class="featured_services_card_head_icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <div class="featured_services_card_head_number">
+                <h1>04</h1>
+              </div>
+            </div>
+            <div class="featured_services_card_content">
+              <h1>Legal Support</h1>
+              <p>
+                Sed ut perspiciatis unde omnis iste natus error voluptatem
+                accusantium doloremque laudantium totam rem aperiam
+              </p>
+            </div>
+
+            <div class="featured_services_card_properties">
+              <p><i class="bi bi-check2"></i>Contract Review</p>
+              <p><i class="bi bi-check2"></i>Title Verification</p>
+              <p><i class="bi bi-check2"></i>Legal Documentation</p>
+            </div>
+
+            <div class="featured_services_card_button">
+              <button>Learn More <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="featured_services_button_foranimation animate-on-scroll slide-up"
+      >
+        <div class="featured_services_button">
+          <button>
+            Discover All Our Services <i class="bi bi-arrow-up-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="featured_agents_section">
+      <div class="featured_agents_head animate-on-scroll slide-up">
+        <h1>Featured Agents</h1>
+      </div>
+      <div class="featured_agents_content animate-on-scroll slide-up">
+        <p>
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </div>
+
+      <div class="featured_agents_container">
+        <div
+          class="featured_agents_card_foranimation animate-on-scroll slide-up"
+        >
+          <div class="featured_agents_card">
+            <div class="featured_agents_img">
+              <img src="assets/img/featured_agent1.webp" alt="" />
+
+              <div class="featured_agents_img_title agent_btn1">
+                <button>Top Agent</button>
+              </div>
+              <div class="featured_agents_img_icons">
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="featured_agents_card_content">
+              <div class="featured_agents_card_title">
+                <h1>Lisa Thompson</h1>
+                <p>Luxury Property Expert</p>
+              </div>
+              <div class="featured_agents_card_box">
+                <div class="featured_agents_card_box1">
+                  <h1>150+</h1>
+                  <p>Properties Sold</p>
+                </div>
+                <div class="featured_agents_card_box_divider"></div>
+                <div class="featured_agents_card_box2">
+                  <h1>4.9</h1>
+                  <p>Rating</p>
+                </div>
+              </div>
+
+              <div class="featured_agents_card_location">
+                <p><i class="bi bi-geo-alt"></i> Miami Beach</p>
+              </div>
+
+              <div class="featured_agents_card_button_box">
+                <div class="featured_agents_card_button_box1">
+                  <button>Waterfront</button>
+                </div>
+                <div class="featured_agents_card_button_box1">
+                  <button>High-Rise</button>
+                </div>
+              </div>
+
+              <div class="featured_agents_card_button">
+                <button>View Full Profile</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="featured_agents_card_foranimation animate-on-scroll slide-up"
+        >
+          <div class="featured_agents_card">
+            <div class="featured_agents_img">
+              <img src="assets/img/featured_agent2.webp" alt="" />
+
+              <div class="featured_agents_img_title agent_btn2">
+                <button>Certified</button>
+              </div>
+              <div class="featured_agents_img_icons">
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="featured_agents_card_content">
+              <div class="featured_agents_card_title">
+                <h1>Robert Chen</h1>
+                <p>Commercial Specialist</p>
+              </div>
+              <div class="featured_agents_card_box">
+                <div class="featured_agents_card_box1">
+                  <h1>90+</h1>
+                  <p>Commercial Sales</p>
+                </div>
+                <div class="featured_agents_card_box_divider"></div>
+
+                <div class="featured_agents_card_box2">
+                  <h1>4.8</h1>
+                  <p>Rating</p>
+                </div>
+              </div>
+
+              <div class="featured_agents_card_location">
+                <p><i class="bi bi-geo-alt"></i> Downtown</p>
+              </div>
+
+              <div class="featured_agents_card_button_box">
+                <div class="featured_agents_card_button_box1">
+                  <button>Office Space</button>
+                </div>
+                <div class="featured_agents_card_button_box1">
+                  <button>Retail</button>
+                </div>
+              </div>
+
+              <div class="featured_agents_card_button">
+                <button>View Full Profile</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="featured_agents_card_foranimation animate-on-scroll slide-up"
+        >
+          <div class="featured_agents_card">
+            <div class="featured_agents_img">
+              <img src="assets/img/featured_agent3.webp" alt="" />
+
+              <div class="featured_agents_img_title agent_btn3">
+                <button>Rising Star</button>
+              </div>
+              <div class="featured_agents_img_icons">
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="featured_agents_img_icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="featured_agents_card_content">
+              <div class="featured_agents_card_title">
+                <h1>Maria Gonzalez</h1>
+                <p>Residential Advisor</p>
+              </div>
+              <div class="featured_agents_card_box">
+                <div class="featured_agents_card_box1">
+                  <h1>75+</h1>
+                  <p>Happy Families</p>
+                </div>
+                <div class="featured_agents_card_box_divider"></div>
+
+                <div class="featured_agents_card_box2">
+                  <h1>4.9</h1>
+                  <p>Rating</p>
+                </div>
+              </div>
+
+              <div class="featured_agents_card_location">
+                <p><i class="bi bi-geo-alt"></i> Suburbs</p>
+              </div>
+
+              <div class="featured_agents_card_button_box">
+                <div class="featured_agents_card_button_box1">
+                  <button>Family Homes</button>
+                </div>
+                <div class="featured_agents_card_button_box1">
+                  <button>First-Time</button>
+                </div>
+              </div>
+
+              <div class="featured_agents_card_button">
+                <button>View Full Profile</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="featured_agents_button_foranimation animate-on-scroll slide-up"
+      >
+        <div class="featured_agents_button">
+          <button>
+            Explore All Our Agents <i class="bi bi-arrow-right-circle"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonials_section">
+      <div class="testimonials_head animate-on-scroll slide-up">
+        <h1>Testimonials</h1>
+      </div>
+
+      <div class="testimonials_content animate-on-scroll slide-up">
+        <p>
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </div>
+
+      <div class="testimonials_container_slider animate-on-scroll slide-up">
+        <div class="testimonials_container_slider_wrapper">
+          <div class="testimonial_slides">
+            <div class="testimonial_slides_left">
+              <div class="testimonial_slides_left_head">
+                <h2>Sed ut perspiciatis unde omnis</h2>
+              </div>
+              <div class="testimonial_slides_left_content">
+                <p>
+                  Proin iaculis purus consequat sem cure digni ssim donec
+                  porttitora entum suscipit rhoncus. Accusantium quam, ultricies
+                  eget id, aliquam eget nibh et. Maecen aliquam, risus at
+                  semper.
+                </p>
+                <p>
+                  Beatae magnam dolore quia ipsum. Voluptatem totam et qui
+                  dolore dignissimos. Amet quia sapiente laudantium nihil illo
+                  et assumenda sit cupiditate. Nam perspiciatis perferendis
+                  minus consequatur. Enim ut eos quo.
+                </p>
+              </div>
+              <div class="testimonial_slides_left_profile">
+                <div class="testimonial_slides_left_profile_img">
+                  <img src="assets/img/testimonial_img1.webp" alt="" />
+                </div>
+                <div class="testimonial_slides_left_profile_content">
+                  <h3>Saul Goodman</h3>
+                  <span>Client</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial_slides_right">
+              <img src="assets/img/testimonial_img1.webp" alt="" />
+            </div>
+          </div>
+
+          <div class="testimonial_slides">
+            <div class="testimonial_slides_left">
+              <div class="testimonial_slides_left_head">
+                <h2>Nemo enim ipsam voluptatem</h2>
+              </div>
+              <div class="testimonial_slides_left_content">
+                <p>
+                  Export tempor illum tamen malis malis eram quae irure esse
+                  labore quem cillum quid cillum eram malis quorum velit fore
+                  eram velit sunt aliqua noster fugiat irure amet legam anim
+                  culpa.
+                </p>
+                <p>
+                  Dolorem excepturi esse qui amet maxime quibusdam aut
+                  repellendus voluptatum. Corrupti enim a repellat cumque est
+                  laborum fuga consequuntur. Dolorem nostrum deleniti quas
+                  voluptatem iure dolorum rerum. Repudiandae doloribus ut
+                  repellat harum vero aut. Modi aut velit aperiam aspernatur
+                  odit ut vitae.
+                </p>
+              </div>
+              <div class="testimonial_slides_left_profile">
+                <div class="testimonial_slides_left_profile_img">
+                  <img src="assets/img/testimonial_img2.webp" alt="" />
+                </div>
+                <div class="testimonial_slides_left_profile_content">
+                  <h3>Sara Wilsson</h3>
+                  <span>Designer</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial_slides_right">
+              <img src="assets/img/testimonial_img2.webp" alt="" />
+            </div>
+          </div>
+
+          <div class="testimonial_slides">
+            <div class="testimonial_slides_left">
+              <div class="testimonial_slides_left_head">
+                <h2>Labore nostrum eos impedit</h2>
+              </div>
+              <div class="testimonial_slides_left_content">
+                <p>
+                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa
+                  multos export minim fugiat minim velit minim dolor enim duis
+                  veniam ipsum anim magna sunt elit fore quem dolore labore
+                  illum veniam.
+                </p>
+                <p>
+                  Itaque ut explicabo vero occaecati est quam rerum sed. Numquam
+                  tempora aut aut quaerat quia illum. Nobis quia autem odit
+                  ipsam numquam. Doloribus sit sint corporis eius totam fuga.
+                  Hic nostrum suscipit corrupti nam expedita adipisci aut optio.
+                </p>
+              </div>
+              <div class="testimonial_slides_left_profile">
+                <div class="testimonial_slides_left_profile_img">
+                  <img src="assets/img/testimonial_img3.webp" alt="" />
+                </div>
+                <div class="testimonial_slides_left_profile_content">
+                  <h3>Matt Brandon</h3>
+                  <span>Freelancer</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial_slides_right">
+              <img src="assets/img/testimonial_img3.webp" alt="" />
+            </div>
+          </div>
+
+          <div class="testimonial_slides">
+            <div class="testimonial_slides_left">
+              <div class="testimonial_slides_left_head">
+                <h2>Impedit dolor facilis nulla</h2>
+              </div>
+              <div class="testimonial_slides_left_content">
+                <p>
+                  Enim nisi quem export duis labore cillum quae magna enim sint
+                  quorum nulla quem veniam duis minim tempor labore quem eram
+                  duis noster aute amet eram fore quis sint minim.
+                </p>
+                <p>
+                  Omnis aspernatur accusantium qui delectus praesentium
+                  repellendus. Facilis sint odio aspernatur voluptas commodi qui
+                  qui qui pariatur. Corrupti deleniti itaque quaerat ipsum
+                  deleniti culpa tempora tempore. Et consequatur exercitationem
+                  hic aspernatur nobis est voluptatibus architecto laborum.
+                </p>
+              </div>
+              <div class="testimonial_slides_left_profile">
+                <div class="testimonial_slides_left_profile_img">
+                  <img src="assets/img/testimonial_img4.webp" alt="" />
+                </div>
+                <div class="testimonial_slides_left_profile_content">
+                  <h3>Jena Karlis</h3>
+                  <span>Store Owner</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial_slides_right">
+              <img src="assets/img/testimonial_img4.webp" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="arrow_container">
+        <i class="fas fa-chevron-left left-arrow"></i>
+        <i class="fas fa-chevron-right right-arrow"></i>
+      </div>
+    </div>
+
+    <div class="why_us_section">
+      <div class="why_us_head animate-on-scroll slide-up">
+        <h1>Why Us</h1>
+      </div>
+      <div class="why_us_content animate-on-scroll slide-up">
+        <p>
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </div>
+
+      <div class="why_us_container">
+        <div class="why_us_left animate-on-scroll slide-left">
+          <div class="why_us_left_img_wrapper">
+            <div class="why_us_left_img">
+              <img src="assets/img/why_us_img.webp" alt="" />
+
+              <div class="why_us_left_floating_stats">
+                <div class="why_us_left_years">
+                  <h1>15+</h1>
+                  <p>Years Excellence</p>
+                </div>
+
+                <div class="why_us_left_clients">
+                  <h1>3.2K</h1>
+                  <p>Happy Clients</p>
+                </div>
+              </div>
+              <div class="why_us_left_img_overlay">
+                <i class="bi bi-play-circle-fill play-icon"></i>
+                <p>Watch Our Story</p>
+              </div>
+              <div class="why_us_left_services">
+                <div class="why_us_left_services_left">
+                  <i class="bi bi-gem"></i>
+                </div>
+                <div class="why_us_left_services_right">
+                  <h5>Premier Service</h5>
+                  <p>Luxury real estate expertise since 2009</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why_us_right">
+          <div class="why_us_right_top_button animate-on-scroll slide-right">
+            <button>
+              <i class="bi bi-star-fill me-2"></i> Why Elite Properties
+            </button>
+          </div>
+
+          <div class="why_us_right_head animate-on-scroll slide-right">
+            <h1>Your Gateway to Exceptional Real Estate Experiences</h1>
+          </div>
+          <div class="why_us_right_content animate-on-scroll slide-right">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation.
+            </p>
+          </div>
+          <div class="why_us_right_container animate-on-scroll slide-right">
+            <div class="why_us_right_card">
+              <div class="why_us_right_card_icon">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div class="why_us_right_card_content">
+                <div class="why_us_right_card_content_head">
+                  <h4>Prime Locations</h4>
+                  <p>
+                    Exclusive access to the most sought-after neighborhoods and
+                    emerging markets.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why_us_right_card">
+              <div class="why_us_right_card_icon">
+                <i class="bi bi-shield-fill-check"></i>
+              </div>
+              <div class="why_us_right_card_content">
+                <div class="why_us_right_card_content_head">
+                  <h4>Guaranteed Results</h4>
+                  <p>
+                    Our proven track record ensures successful transactions and
+                    satisfied clients.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why_us_right_card">
+              <div class="why_us_right_card_icon">
+                <i class="bi bi-clock-fill"></i>
+              </div>
+              <div class="why_us_right_card_content">
+                <div class="why_us_right_card_content_head">
+                  <h4>Fast Processing</h4>
+                  <p>
+                    Streamlined processes and expert negotiation to close deals
+                    efficiently.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="why_us_right_card">
+              <div class="why_us_right_card_icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <div class="why_us_right_card_content">
+                <div class="why_us_right_card_content_head">
+                  <h4>Expert Team</h4>
+                  <p>
+                    Certified professionals with deep market knowledge and
+                    client dedication.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="why_us_right_increment_container animate-on-scroll slide-right"
+          >
+            <div class="why_us_inc">
+              <h1><span id="inc7"></span></h1>
+              <p>% Success Rate</p>
+            </div>
+            <div class="why_us_inc_divider"></div>
+
+            <div class="why_us_inc">
+              <h1><span id="inc8"></span></h1>
+              <p>+ Properties Sold</p>
+            </div>
+            <div class="why_us_inc_divider"></div>
+
+            <div class="why_us_inc">
+              <h1><span id="inc9"></span></h1>
+              <p>/7 Support Available</p>
+            </div>
+          </div>
+
+          <div class="why_us_right_buttons animate-on-scroll slide-right">
+            <button class="why_us_right_button1">Explore Properties</button>
+            <button class="why_us_right_button2">Schedule Consultation</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="recent_blog_post_section">
+      <div class="recent_blog_post_head animate-on-scroll slide-up">
+        <h1>Recent Blog Posts</h1>
+      </div>
+      <div class="recent_blog_post_content animate-on-scroll slide-up">
+        <p>
+          Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+          consectetur velit
+        </p>
+      </div>
+
+      <div class="recent_blog_post_container">
+        <div class="recent_blog_post_card animate-on-scroll slide-up">
+          <div class="recent_blog_post_img">
+            <img src="assets/img/recent_blog_img1.webp" alt="" />
+
+            <div class="recent_blog_post_img_btn">
+              <button>DECEMBER 12</button>
+            </div>
+          </div>
+          <div class="recent_blog_post_card_content">
+            <h3>Eum ad dolor et. Autem aut fugiat debitis</h3>
+            <span>Read More <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="recent_blog_post_card animate-on-scroll slide-up">
+          <div class="recent_blog_post_img">
+            <img src="assets/img/recent_blog_img2.webp" alt="" />
+
+            <div class="recent_blog_post_img_btn">
+              <button>JULY 17</button>
+            </div>
+          </div>
+          <div class="recent_blog_post_card_content">
+            <h3>Et repellendus molestiae qui est sed omnis</h3>
+            <span>Read More <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="recent_blog_post_card animate-on-scroll slide-up">
+          <div class="recent_blog_post_img">
+            <img src="assets/img/recent_blog_img3.webp" alt="" />
+
+            <div class="recent_blog_post_img_btn">
+              <button>SEPTEMBER 05</button>
+            </div>
+          </div>
+          <div class="recent_blog_post_card_content">
+            <h3>Quia assumenda est et veritati tirana ploder</h3>
+            <span>Read More <i class="bi bi-arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="property_journey_section">
+      <div class="property_journey_container">
+        <div class="property_journey_left">
+          <div
+            class="property_journey_left_top_button animate-on-scroll slide-left"
+          >
+            <button>Your Property Journey Starts Here</button>
+          </div>
+          <div class="property_journey_left_head animate-on-scroll slide-left">
+            <h1>Ready to Find Your Perfect Investment?</h1>
+          </div>
+          <div
+            class="property_journey_left_content animate-on-scroll slide-left"
+          >
+            <p>
+              Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+              posuere cubilia curae; Mauris viverra veniam sit amet lacus
+              cursus. Sed ut perspiciatis unde omnis iste natus error sit
+              voluptatem.
+            </p>
+          </div>
+          <div
+            class="property_journey_left_properties animate-on-scroll slide-left"
+          >
+            <p>
+              <i class="bi bi-check-circle-fill"></i> Expert market analysis and
+              insights
+            </p>
+            <p>
+              <i class="bi bi-check-circle-fill"></i> Personalized property
+              recommendations
+            </p>
+            <p>
+              <i class="bi bi-check-circle-fill"></i> End-to-end transaction
+              support
+            </p>
+          </div>
+          <div
+            class="property_journey_left_bottom_btns animate-on-scroll slide-left"
+          >
+            <div class="property_journey_left_bottom_btn1">
+              <button>
+                <i class="bi bi-person-lines-fill"></i>
+                Get Free Consultation
+              </button>
+            </div>
+            <div class="property_journey_left_bottom_btn2">
+              <button>
+                <i class="bi bi-telephone-fill"></i>
+                Call (555) 123-4567
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="property_journey_right animate-on-scroll slide-right">
+          <div class="property_journey_right_img">
+            <img src="assets/img/property_journey_img.webp" alt="" />
+
+            <div class="property_journey_right_img_float_btn">
+              <button>
+                <i class="bi bi-star-fill"></i>Trusted by 500+ Clients
+              </button>
+            </div>
+            <div class="property_journey_right_img_float_container">
+              <div class="property_journey_right_img_float_properties_sold">
+                <div class="float_properties_sold_icon">
+                  <i class="bi bi-house-heart-fill"></i>
+                </div>
+                <div class="float_properties_sold_content">
+                  <h1>850+</h1>
+                  <p>Properties Sold</p>
+                </div>
+              </div>
+              <div class="property_journey_right_img_float_years_experience">
+                <div class="float_years_experience_icon">
+                  <i class="bi bi-trophy-fill"></i>
+                </div>
+                <div class="float_years_experience_content">
+                  <h1>15</h1>
+                  <p>Years Experience</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer_section">
+      <div class="footer_column1 animate-on-scroll slide-left">
+        <h1>TheProperty</h1>
+        <p>
+          Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+          posuere cubilia curae. Donec velit neque auctor sit amet aliquam vel
+          ullamcorper sit amet ligula.
+        </p>
+        <h2>Stay Updated</h2>
+        <form action="">
+          <div class="email_inp">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit"><i class="bi bi-send"></i></button>
+          </div>
+        </form>
+      </div>
+      <div class="footer_column2 animate-on-scroll slide-up">
+        <h1>Company</h1>
+        <a href="#"><i class="bi bi-chevron-right"></i> About</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Careers</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Press</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Blog</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Contact</a>
+      </div>
+      <div class="footer_column3 animate-on-scroll slide-up">
+        <h1>Solutions</h1>
+
+        <a href="#"><i class="bi bi-chevron-right"></i> Digital Strategy</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Cloud Computing</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Data Analytics</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> AI Solutions</a>
+        <a href="#"><i class="bi bi-chevron-right"></i> Cybersecurity</a>
+      </div>
+      <div class="footer_column4 animate-on-scroll slide-right">
+        <h1>Get in Touch</h1>
+        <p>
+          <i class="bi bi-geo-alt"></i>Malwani Block 5, Malad(W) Mumbai-400095,
+          Maharashtra India
+        </p>
+
+        <p><i class="bi bi-telephone"></i> +91 8850534207</p>
+        <p><i class="bi bi-envelope"></i> mouryaa201@gmail.com</p>
+
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer_bottom">
+      <div class="footer_bottom_left animate-on-scroll slide-left">
+        <p>© Copyright <strong>MyWebsite</strong> All Rights Reserved</p>
+      </div>
+      <div class="footer_bottom_right animate-on-scroll slide-right">
+        <div class="footer_bottom_top">
+          <p>Privacy Policy</p>
+          <p>Terms of Service</p>
+          <p>Cookie Policy</p>
+        </div>
+        <div class="footer_bottom_bottom">
+          <p>Designed by <strong style="color: #ffffff">Abhishek</strong></p>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="scroll_top"> <i class="bi bi-arrow-up-short"></i></a>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
+
+<!-- website link 
+https://bootstrapmade.com/demo/TheProperty/ -->
